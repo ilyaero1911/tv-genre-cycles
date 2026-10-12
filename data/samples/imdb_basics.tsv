@@ -1,0 +1,101 @@
+tconst	titleType	primaryTitle	originalTitle	isAdult	startYear	endYear	runtimeMinutes	genres
+tt0035599	tvSeries	Voice of Firestone Televues	Voice of Firestone Televues	0	1943	1947	15	\N
+tt0035803	tvSeries	The German Weekly Review	Die Deutsche Wochenschau	0	1940	1945	\N	Documentary,News
+tt0038276	tvSeries	You Are an Artist	You Are an Artist	0	1946	1955	15	Talk-Show
+tt0039120	tvSeries	Americana	Americana	0	1947	1949	30	Family,Game-Show
+tt0039121	tvSeries	Birthday Party	Birthday Party	0	1947	1949	30	Family
+tt0039122	tvSeries	The Borden Show	The Borden Show	0	1947	\N	30	Comedy,Music
+tt0039123	tvSeries	Kraft Mystery Theatre	Kraft Television Theatre	0	1947	1958	60	Drama
+tt0039124	tvSeries	Party Line	Party Line	0	1946	\N	30	\N
+tt0039125	tvSeries	Public Prosecutor	Public Prosecutor	0	1947	1951	20	Crime,Drama,Mystery
+tt0040021	tvSeries	Actor's Studio	Actor's Studio	0	1948	1950	30	Drama
+tt0040022	tvSeries	The Adventures of Oky Doky	The Adventures of Oky Doky	0	1948	1949	30	Comedy,Family,Fantasy
+tt0040023	tvSeries	The Alan Dale Show	The Alan Dale Show	0	1948	1951	30	Music
+tt0040024	tvSeries	America Song	America Song	0	1948	1949	15	Music
+tt0040025	tvSeries	America Speaks	America Speaks	0	1948	\N	15	\N
+tt0040026	tvSeries	America's Town Meeting	America's Town Meeting	0	1948	1952	60	Talk-Show
+tt0040027	tvSeries	The Arrow Show	The Arrow Show	0	1948	1949	30	Comedy,Music
+tt0040028	tvSeries	Talent Scouts	Talent Scouts	0	1948	1958	30	Comedy,Family,Music
+tt0040029	tvSeries	At Liberty Club	At Liberty Club	0	1948	\N	30	Music
+tt0040030	tvSeries	Author Meets the Critics	Author Meets the Critics	0	1947	1954	30	Family,Talk-Show
+tt0040031	tvSeries	Barney Blake, Police Reporter	Barney Blake, Police Reporter	0	1948	\N	30	Crime,Drama
+tt0040032	tvSeries	The Bigelow Show	The Bigelow Show	0	1948	1949	30	Music
+tt0040033	tvSeries	Break the Bank	Break the Bank	0	1948	1957	30	Family,Game-Show
+tt0040034	tvSeries	Candid Camera	Candid Camera	0	1948	1952	30	Comedy,Family,Reality-TV
+tt0040035	tvSeries	Captain Billy's Mississippi Music Hall	Captain Billy's Mississippi Music Hall	0	1948	\N	30	Comedy,Music
+tt0040036	tvSeries	The Chevrolet Tele-Theatre	The Chevrolet Tele-Theatre	0	1948	1950	30	Drama
+tt0040037	tvSeries	The Fashion Story	The Fashion Story	0	1948	1949	30	Comedy
+tt0040038	tvSeries	The Growing Paynes	The Growing Paynes	0	1948	1949	30	Comedy,Family
+tt0040039	tvSeries	Hollywood Screen Test	Hollywood Screen Test	0	1948	1953	30	Family
+tt0040040	tvSeries	Kobb's Corner	Kobb's Corner	0	1948	1949	30	\N
+tt0040041	tvSeries	The Milton Berle Show	Texaco Star Theatre Starring Milton Berle	0	1948	1956	60	Comedy,Family
+tt0040042	tvSeries	The Morey Amsterdam Show	The Morey Amsterdam Show	0	1948	1950	30	Comedy,Family,Music
+tt0040043	tvSeries	Movieland Quiz	Movieland Quiz	0	1948	\N	30	Game-Show
+tt0040044	tvSeries	Museum of Science and Industry	Museum of Science and Industry	0	1948	\N	30	\N
+tt0040045	tvSeries	Okay, Mother	Okay, Mother	0	1948	1951	30	Comedy,Family,Music
+tt0040046	tvSeries	On the Corner	On the Corner	0	1948	\N	30	Talk-Show
+tt0040047	tvSeries	Paris Cavalcade of Fashions	Paris Cavalcade of Fashions	0	1948	1949	15	\N
+tt0040048	tvSeries	The Perry Como Show	The Perry Como Show	0	1948	1967	60	Music
+tt0040049	tvSeries	The Philco Television Playhouse	The Philco Television Playhouse	0	1948	1956	60	Drama
+tt0040050	tvSeries	Picture This	Picture This	0	1948	1949	10	Family
+tt0040051	tvSeries	Studio One	Studio One	0	1948	1958	60	Drama
+tt0040052	tvSeries	The Swift Show	The Swift Show	0	1948	\N	30	Comedy,Music
+tt0040053	tvSeries	The Ed Sullivan Show	Toast of the Town	0	1948	1971	60	Music,Talk-Show
+tt0040054	tvSeries	U.N. Casebook	U.N. Casebook	0	1948	1949	\N	\N
+tt0040055	tvSeries	Variety	Variety	0	1948	\N	30	\N
+tt0040056	tvSeries	Village Barn	Village Barn	0	1948	1950	\N	Music
+tt0040057	tvSeries	We, the People	We, the People	0	1948	1952	30	Talk-Show
+tt0040058	tvSeries	Welcome Aboard	Welcome Aboard	0	1948	1949	30	Comedy,Music
+tt0040059	tvSeries	What's It Worth	What's It Worth	0	1948	1949	30	\N
+tt0040061	tvSeries	You're Invited	You're Invited	0	1948	\N	30	Comedy,Music
+tt0040062	tvSeries	Young Broadway	Young Broadway	0	1948	1949	20	Musical
+tt0040990	tvSeries	ABC Barn Dance	ABC Barn Dance	0	1949	\N	30	Music
+tt0040991	tvSeries	ABC Television Players	ABC Television Players	0	1949	\N	30	Drama
+tt0040992	tvSeries	Action Autographs	Action Autographs	0	1949	\N	15	Comedy,Family
+tt0040993	tvSeries	The Admiral Broadway Revue	The Admiral Broadway Revue	0	1949	\N	60	Comedy,Music
+tt0040994	tvSeries	Adventures in Jazz	Adventures in Jazz	0	1949	\N	30	Music
+tt0040995	tvSeries	Al Morgan	Al Morgan	0	1949	1951	30	Family,Music
+tt0040996	tvSeries	The Aldrich Family	The Aldrich Family	0	1949	1953	30	Comedy,Family
+tt0040997	tvSeries	Alice Pearce	Alice Pearce	0	1949	\N	15	Comedy,Music
+tt0040998	tvSeries	The Amazing Polgar	The Amazing Polgar	0	1949	\N	10	\N
+tt0040999	tvSeries	American Minstrels of 1949	American Minstrels of 1949	0	1949	\N	60	Music
+tt0041000	tvSeries	And Everything Nice	And Everything Nice	0	1949	1950	30	\N
+tt0041001	tvSeries	Armchair Detective	Armchair Detective	0	1949	1949	\N	Crime,Drama,Mystery
+tt0041002	tvSeries	Arthur Godfrey and His Friends	Arthur Godfrey and His Friends	0	1949	1959	60	Music
+tt0041003	tvSeries	Auction-Aire	Auction-Aire	0	1949	1950	30	\N
+tt0041004	tvSeries	Backstage with Barry Wood	Backstage with Barry Wood	0	1949	\N	15	Music
+tt0041005	tvSeries	Believe It or Not	Believe It or Not	0	1949	1950	30	Drama,History
+tt0041006	tvSeries	The Benny Rubin Show	The Benny Rubin Show	0	1949	\N	30	Comedy
+tt0041007	tvSeries	The Big Story	The Big Story	0	1949	1959	30	Drama
+tt0041008	tvSeries	The Black Robe	The Black Robe	0	1949	\N	\N	Drama
+tt0041009	tvSeries	Blind Date	Blind Date	0	1949	1953	30	Game-Show
+tt0041010	tvSeries	Blues by Bargy	Blues by Bargy	0	1949	1950	15	Music
+tt0041011	tvSeries	Bowling Headliners	Bowling Headliners	0	1949	\N	30	Sport
+tt0041012	tvSeries	Cactus Jim	Cactus Jim	0	1949	\N	30	\N
+tt0041013	tvSeries	Capitol Cloak Room	Capitol Cloak Room	0	1949	1950	30	\N
+tt0041014	tvSeries	Captain Video and His Video Rangers	Captain Video and His Video Rangers	0	1949	1955	30	Action,Adventure,Family
+tt0041015	tvSeries	Cavalcade of Stars	Cavalcade of Stars	0	1949	1952	60	Comedy,Family,Music
+tt0041016	tvSeries	Celebrity Time	Celebrity Time	0	1948	1952	30	Family,Game-Show
+tt0041017	tvSeries	The Cliff Edwards Show	The Cliff Edwards Show	0	1949	\N	15	Music
+tt0041018	tvSeries	Colgate Theatre	Colgate Theatre	0	1949	1950	30	Drama
+tt0041019	tvSeries	A Couple of Joes	A Couple of Joes	0	1949	1950	30	Comedy,Music
+tt0041020	tvSeries	Easy Aces	Easy Aces	0	1949	1950	15	Comedy,Family,Talk-Show
+tt0041021	tvSeries	The Ed Wynn Show	The Ed Wynn Show	0	1949	1950	30	Comedy,Music
+tt0041022	tvSeries	The Fifty-Fourth Street Revue	The Fifty-Fourth Street Revue	0	1949	1950	60	Comedy,Music
+tt0041023	tvSeries	Fireside Theatre	Fireside Theatre	0	1949	1955	30	Drama
+tt0041024	tvSeries	The Ford Television Theatre	The Ford Television Theatre	0	1952	1957	30	Drama
+tt0041025	tvSeries	The Front Page	The Front Page	0	1949	1950	30	Comedy,Drama
+tt0041026	tvSeries	Front Row Center	Front Row Center	0	1949	1950	60	Comedy,Family,Music
+tt0041027	tvSeries	The Goldbergs	The Goldbergs	0	1949	1957	30	Comedy
+tt0041028	tvSeries	Hold It Please	Hold It Please	0	1949	\N	30	Family,Game-Show
+tt0041029	tvSeries	Hollywood House	Hollywood House	0	1949	1950	30	Comedy
+tt0041030	tvSeries	Hopalong Cassidy	Hopalong Cassidy	0	1952	1954	60	Western
+tt0041031	tvSeries	Inside U.S.A. with Chevrolet	Inside U.S.A. with Chevrolet	0	1949	1950	30	Comedy,Music
+tt0041032	tvSeries	Jack Leonard	Jack Leonard	0	1949	\N	15	\N
+tt0041033	tvSeries	The Jacques Fray Music Room	The Jacques Fray Music Room	0	1949	\N	30	Music
+tt0041034	tvSeries	Kay Kyser's Kollege of Musical Knowledge	Kay Kyser's Kollege of Musical Knowledge	0	1949	\N	60	Comedy,Family,Game-Show
+tt0041035	tvSeries	Leave It to the Girls	Leave It to the Girls	0	1947	1963	30	Family,Talk-Show
+tt0041036	tvSeries	The Life of Riley	The Life of Riley	0	1948	1950	30	Comedy
+tt0041037	tvSeries	Lights Out	Lights Out	0	1946	1952	30	Horror,Mystery,Sci-Fi
+tt0041038	tvSeries	The Lone Ranger	The Lone Ranger	0	1949	1957	30	Action,Western
+tt0041039	tvSeries	Mama	Mama	0	1949	1957	30	Comedy,Drama,Family

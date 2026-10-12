@@ -1,0 +1,12 @@
+data/raw/
+warehouse/*.duckdb
+warehouse/*.wal
+logs/*.log
+logs/*.out
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+
+.env*
+!.env.example
+.DS_Store

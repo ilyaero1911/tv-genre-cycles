@@ -1,0 +1,336 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sparql xmlns="http://www.w3.org/2005/sparql-results#">
+	<head>
+		<variable name="item" />
+		<variable name="imdb" />
+		<variable name="start" />
+		<variable name="genreLabel" />
+		<variable name="countryLabel" />
+		<variable name="networkLabel" />
+		<variable name="seasons" />
+		<variable name="episodes" />
+	</head>
+	<results>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q3923935</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-03-04T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0174138</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">fiction television program</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">Italy</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">Rai 1</literal>
+			</binding>
+			<binding name="seasons">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">2</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">8</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q3955550</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-01-04T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0475718</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">Italy</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">Rai 2</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">2</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4128469</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-05-01T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0096724</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">crime film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">Soviet Union</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">5</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4315356</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-01-10T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0098032</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">LGBT-related television series</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United Kingdom</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">BBC Two</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">3</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4320667</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-02-01T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0098875</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">drama film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">Soviet Union</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4320667</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-02-01T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0098875</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">biographical film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">Soviet Union</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4384432</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-04-22T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0096716</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">drama television series</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United Kingdom</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">Channel 4</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">6</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4415145</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-09-19T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0098897</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">LGBT-related television series</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United Kingdom</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">BBC Two</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">4</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4415709</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-01-01T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0099543</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">biographical film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United States</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">CBS</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4415709</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-01-01T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0099543</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">spy film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United States</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">CBS</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4722005</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-01-20T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0462077</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United Kingdom</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">BBC Children's and Education</literal>
+			</binding>
+			<binding name="seasons">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">2</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">27</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4926545</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-02-11T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0099148</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">crime film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United States</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">NBC</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4926545</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-02-11T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0099148</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">trial film</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United States</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">NBC</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q4958359</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-02-03T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0143003</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">mecha</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">Japan</literal>
+			</binding>
+			<binding name="seasons">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">1</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">48</literal>
+			</binding>
+		</result>
+		<result>
+			<binding name="item">
+				<uri>http://www.wikidata.org/entity/Q5274385</uri>
+			</binding>
+			<binding name="start">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-11-14T00:00:00Z</literal>
+			</binding>
+			<binding name="imdb">
+				<literal>tt0146381</literal>
+			</binding>
+			<binding name="genreLabel">
+				<literal xml:lang="en">thriller television series</literal>
+			</binding>
+			<binding name="countryLabel">
+				<literal xml:lang="en">United Kingdom</literal>
+			</binding>
+			<binding name="networkLabel">
+				<literal xml:lang="en">BBC Two</literal>
+			</binding>
+			<binding name="seasons">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">1</literal>
+			</binding>
+			<binding name="episodes">
+				<literal datatype="http://www.w3.org/2001/XMLSchema#decimal">6</literal>
+			</binding>
+		</result>
+		</results>
+</sparql>
